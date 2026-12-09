@@ -6,4 +6,4 @@ Daniel Saatchi, PhD
 
 PIAX Research Professor of 
 
-Computer Science and Biomechatronics [4] Intelligent Systems Designs, AI & Brain-Inteface Metamaterials
+Computer Science and Artificial Intelligence [4] Intelligent Systems Designs, Biomechatronics & Brain-Inteface Metamaterials
